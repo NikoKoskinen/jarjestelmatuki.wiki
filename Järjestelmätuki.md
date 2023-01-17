@@ -67,7 +67,7 @@ Net adapter | VMnet2 Host only
 
 Käyttöjärjestelmänä Microsoft Windows server 2019 Standard.
 
-Kone on metsän ensimmäinen kontrolleri jossa on roolit:
+Kone on metsään liitetty toinen kontrolleri jossa on roolit:
 1. Active Directory Domain services
 2. Domain Name Services
 3. Dynamic Host Configuration Services
