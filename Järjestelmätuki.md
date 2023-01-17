@@ -14,8 +14,8 @@ Laiteasetukset ilmenevät taulukosta:
 |---|---|
 Ram | 4 GB
 Prosessors | 4
-hard disc | 60 GB
-net adabter | VMnet2 Host only
+Hard disc | 60 GB
+Net adapter | VMnet2 Host only
 
 
 ## JTAD2
