@@ -25,7 +25,7 @@ Kone on metsän ensimmäinen kontrolleri jossa on roolit:
 1. Active Directory Domain services
 2. Domain Name Services
 
-AD:n asetukset ovat seuraavat:
+ADDS:n asetukset ovat seuraavat:
 ``` powershell
 #
 # Windows PowerShell script for AD DS Deployment
@@ -44,9 +44,16 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-
-
 ```
+
+AD- asennus luo myös DNS palvelimen siihen lisätään **Forwarder**-asetukset luokan dns-palvelimiin.
+| Asetus | Arvo |
+|---|---|
+UseRootHint | True
+Timeout(s) | 3
+EnableReordering | True
+IPAddress | {10.66.0.2, 10.66.0.3}
+ReorderedIPAddress | {10.66.0.2, 10.66.0.3}
 
 ## JTAD2
 
