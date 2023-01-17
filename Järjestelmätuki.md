@@ -17,6 +17,50 @@ Prosessors | 4
 Hard disc | 60 GB
 Net adapter | VMnet2 Host only
 
+Käyttöjärjestelmänä Microsoft Windows server 2022 Standard 21H2 
+
+### Asennetut Roolit
+
+Kone on metsän ensimmäinen kontrolleri jossa on roolit:
+1. Active Directory Domain services
+2. Domain Name Services
+
+AD:n asetukset ovat seuraavat:
+``` powershell
+#
+# Windows PowerShell script for AD DS Deployment
+#
+
+Import-Module ADDSDeployment
+Install-ADDSForest `
+-CreateDnsDelegation:$false `
+-DatabasePath "C:\Windows\NTDS" `
+-DomainMode "WinThreshold" `
+-DomainName "systemmaintenance.intra" `
+-DomainNetbiosName "SYSTEMMAINTENAN" `
+-ForestMode "WinThreshold" `
+-InstallDns:$true `
+-LogPath "C:\Windows\NTDS" `
+-NoRebootOnCompletion:$false `
+-SysvolPath "C:\Windows\SYSVOL" `
+-Force:$true
+
+
+```
 
 ## JTAD2
 
+Laiteasetukset ilmenevät taulukosta:
+| Asetus | Arvo |
+|---|---|
+Ram | 4 GB
+Prosessors | 4
+Hard disc | 60 GB
+Net adapter | VMnet2 Host only
+
+Käyttöjärjestelmänä Microsoft Windows server 2019 Standard.
+
+Kone on metsän ensimmäinen kontrolleri jossa on roolit:
+1. Active Directory Domain services
+2. Domain Name Services
+3. Dynamic Host Configuration Services
