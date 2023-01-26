@@ -84,8 +84,12 @@ Palvelimeen sallitaan liikenne kaikista verkon `192.168.192.0/24` osoitteista.
 Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osotteista.
 
 Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
+```
 # Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256
+# replication privilege.
+local   replication     all                                     scram-sha-256
+```
 
 ## JTAD2
 
