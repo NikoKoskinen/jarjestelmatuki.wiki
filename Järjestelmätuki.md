@@ -80,6 +80,8 @@ postgres|192.168.192.128
 Palvelua varten DNS- palvelimelle luotiin CNAME
 (`aliastietue postgreSQL.systemmaintenance.intra.` )
 
+Palvelimeen sallitaan liikenne kaikista verkon `192.168.192.0/24` osoitteista.
+Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osotteista.
 
 ## JTAD2
 
