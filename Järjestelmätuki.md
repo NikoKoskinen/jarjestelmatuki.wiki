@@ -75,6 +75,9 @@ postgres|192.168.192.128
 * PGBouncer-portti 6432
 * PGadgetti
 * PostGIS-laajennus
+* Ajurit: JDBC, ODBC 64Bit sekä .net
+
+Palvelua varten DNS- palvelimelle luotiin CNAME (`aliastietue postgreSQL.systemmaintenance.intra.` )
 
 
 
@@ -88,7 +91,7 @@ Prosessors | 4
 Hard disc | 60 GB
 Net adapter | VMnet2 Host only
 
-Käyttöjärjestelmänä Microsoft Windows server 2019 Standard.
+Käyttöjärjestelmänä Microsoft Windows server 2019 Standard. `192.168.192.11`.
 
 Kone on metsään liitetty toinen kontrolleri jossa on roolit:
 1. Active Directory Domain services
