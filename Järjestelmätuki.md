@@ -57,6 +57,25 @@ IPAddress | {10.66.0.2, 10.66.0.3}
 ReorderedIPAddress | {10.66.0.2, 10.66.0.3}
 
 DNS-vyöhykkeet ovat seuraaavat:
+ | DNS-nimi | IP-osoite |
+|---|---|
+JTAD1|192.168.192.10
+JTAD2|192.168.192.11
+Linuxtesti|192.168.162.60
+postgres|192.168.192.128
+
+# PostgreSQL-tietokantapalvelin
+**W10** koneeseen on asennettu PostgreSQL 15 **EDB**-jakeluna. Palvelimeen tehtii seuraavat asetukset:
+
+* Datahakemisto c:\Program fiels\PostgreSQL\15\data
+* Windows-palvelutunnus postgres
+* pääkäyttäjä postgres
+* Salasana Q2werty
+* TCP-portti 5432
+* PGBouncer-portti 6432
+* PGadgetti
+* PostGIS-laajennus
+
 
 
 ## JTAD2
