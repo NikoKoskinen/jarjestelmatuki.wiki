@@ -2,7 +2,7 @@
 
 Palvelimet on toteutettu virtualisoituna**VMWARE** alustalle. Rakenne on seuraava:
 
-![jt verkko](https://user-images.githubusercontent.com/111054049/212891788-352d16dc-fd42-4947-996b-310f6f9d092a.png)
+![jt verkko](https://user-images.githubusercontent.com/111054049/217778943-d4290a71-c6f0-4e25-97a4-63561c36ba78.png)
 
 ## **JTAD1**
 
