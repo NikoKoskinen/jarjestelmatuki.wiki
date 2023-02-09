@@ -1,4 +1,4 @@
-Asennushakemistot ja perusasetukset
+# Asennushakemistot ja perusasetukset
 Palvelimena käytetään versioita 14 apt repositoriosta apt-get install postgresql-15
 
 Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
@@ -6,10 +6,10 @@ Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
 Tietokannan pääkäyttäjä
 Asennuksessa tietokannan pääkäyttäjälle luotiin oletuksena tili 'postgres'. Lisää pääkäyttäjiä voi luoda postgresqlkonsolissa. Kirjaudu postgres:iin komennolla 'sudo -i -u postgres', konsoli avataan psql-komennolla. Uusi käyttäjätunnus on luotava versio 15 tukemalla tavalla: 'CREATE ROLE name PASSWORD '******' SUPERUSER INHERIT LOGIN;' Käyttäjäluonnin onnistumisen voi tarkistaa komennolla '\du'.
 
-Palomuuriasetukset
+## Palomuuriasetukset
 Graafinen palomuurin hallintaohjelma ei välttämättä tee liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalissa komennolla: 'SUDO ufw allow from 192.168.192.0/24 to any port 5432 proto tcp". Terminaalissa tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
 
-Järjestelmähallinta Webmin avulla
+## Järjestelmähallinta Webmin avulla
 Palveluiden ja käyttäjien hallintaa varten koneeseen on asennettu Webmin-hallintasovellus. Asennus on tehty seuraavan ohjeen mukaisesti: https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04 Sovellus kuuntelee TCP-porttia '10000'. Webmin hallintaa varten lisättiiin sääntö: 'sudo ufw allow from 192.168.192.0/24 to any port.'
 
 postgresql.conf
