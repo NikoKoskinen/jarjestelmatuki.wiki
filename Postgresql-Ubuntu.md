@@ -12,9 +12,9 @@ Graafinen palomuurin hallintaohjelma ei välttämättä tee liikenteen sallivaa 
 ## Järjestelmähallinta Webmin avulla
 Palveluiden ja käyttäjien hallintaa varten koneeseen on asennettu Webmin-hallintasovellus. Asennus on tehty seuraavan ohjeen mukaisesti: https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04 Sovellus kuuntelee TCP-porttia '10000'. Webmin hallintaa varten lisättiiin sääntö: 'sudo ufw allow from 192.168.192.0/24 to any port.'
 
-postgresql.conf
+## postgresql.conf
 Asennuksen jälkeen aktivoidaan kaikki verkkokortit ottamaan vastaan yhteyksiä. Se tehdään muokkaamalla 'postgresql.conf'-tiedostoa sopivalla editorilla esim. nano. Muokkaus on tehtävä pääkäyttäjänä. Asetustiedosto löytyvät hakemistosta '/etc/postgresql/15/main'.
-
+```
 listen_addresses = '*'		# what IP address(es) to listen on;
 					# comma-separated list of addresses;
 					# defaults to 'localhost'; use '*' for all
@@ -22,6 +22,7 @@ listen_addresses = '*'		# what IP address(es) to listen on;
 port = 5432				# (change requires restart)
 max_connections = 100			# (change requires restart)
 superuser_reserved_connections = 3	# (change requires restart)
+```
 
 ## pg_hba.conf
 
