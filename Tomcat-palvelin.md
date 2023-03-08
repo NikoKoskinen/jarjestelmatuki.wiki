@@ -14,7 +14,7 @@ GeoServer -palvelin vaatii toimiakseen JRE-version 8 tai 11. Debian 11 -versioon
 käytössä oleva versio 11.0.16.
 version tarkistus: `java -version`
 
-Palvelimelle luodaan oma tunnus tomcat sudo useradd -r -m -U -d /opt/tomcat -s /bin/false tomcat
+Palvelimelle luodaan oma tunnus tomcat9 sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 
 
 # Tomcat-palvelimen asennus
 Palvelimelle asennetaan tomcat kehoitteella: `sudo apt install tomcat9 -y`
