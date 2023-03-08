@@ -80,7 +80,7 @@ Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäises
 | www1 | port.conf | /etc/apache2/port.conf
 | www2 | www root | var/www/html
 | www2 | geo-hakemisto | var/www/html/geo
-| www2 | apache2.conf | apache2.conf
+| www2 | apache2.conf | /etc/apache2/apache2.conf
 | www2 | port.conf | /etc/apache2/port.conf
 
 Molemmat palvelimet käyttävät http-porttina 8080-porttia. Salatun liikenteen https (443) portit on otettu pois käytöstä, koska taustapalvelun liikenteen salaaminen lisää latausviivetta. Tarvittaessa NGINX-palvelimelle voi asentaa varmenteen ja ottaa salauksen käyttöön. Sivustojen ylläpitäjää varten koneisiin asennettiin Webmin-sovellus, joka kuuntelee TCP-porttia 10000.
