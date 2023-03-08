@@ -32,6 +32,8 @@ Tarkistetaan että asennus on onnistunut ja palvelut käynnissä:
 
 Asennetaan tomcat palvelimen hallinta ohjelmistot:
 `sudo apt install tomcat9-admin`
+tarkista että palveluun pääsee käsiksi selaimella:
+`http://localhost:8080/`
 
 
 ## Web-pohjaisen hallinnan asetukset
