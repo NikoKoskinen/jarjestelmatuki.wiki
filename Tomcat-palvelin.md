@@ -17,6 +17,8 @@ version tarkistus: `java -version`
 Palvelimelle luodaan oma tunnus tomcat9 sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 
 
 # Tomcat-palvelimen asennus
+Asennus ohjeet:
+https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/
 Palvelimelle asennetaan tomcat kehoitteella: `sudo apt install tomcat9 -y`
 
 ⚠️ Tomcat:n version pitää olla 9.x, koska uudemmissa versioissa on eri Java-moottori, joka ei tue GeoServer:n war-pakettia. Muista myös tarkistaa asennushakemiston polku! Siina ei nykyisin välttämättä ole esimerkin rakennetta.
