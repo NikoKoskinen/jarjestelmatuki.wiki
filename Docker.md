@@ -36,3 +36,11 @@ Docker-virtualisointi tehdään **docker-image**:N avulla. Sen voi luoda itse oh
 
 Tärkeimmät komennot löytyvät seuraavasta kuvasta:
 ![](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png)
+
+## Trilium notes
+Trillium Notes - palvelinta käytetään  docker-kontin kautta.
+Trillium käyttää oletuksena porttia `8080`, joka on jo Tomcat-palvelimen käytössä. Portti uudelleen ohjataan käyttämään porttia `9000`.
+
+### Asennus
+Trilium Notes -palvelimen image asennetaan komennolla `sudo docker pull zadam/trilium`
+Kontin portti konfiguroidaan komennolla `docker run -p 9000:8080 trilium`
