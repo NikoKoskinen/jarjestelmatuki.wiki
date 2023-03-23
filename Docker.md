@@ -1,9 +1,10 @@
-## docker asennus linux mint 21
-Asennus ohjeet:
-https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
+## Docker asennus linux mint 21
 
 Docker on virtuaalisointialusta sovellusvirtualisointiin. Käytetään yleensä Linux-alustalla tai windows alijärjestelmän kautta.
 Sitä voidaan ajaa myös HyperV: tai Virtualbox:n avulla. Tämä on asennettu palvelin ryhmän `www3.systemmaintenance.intran` alle.
+
+Asennus ohjeet:
+https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
 
 ```
 sudo apt update
