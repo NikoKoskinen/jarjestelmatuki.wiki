@@ -1,6 +1,10 @@
 ## docker asennus linux mint 21
 Asennus ohjeet:
 https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
+
+Docker on virtuaalisointialusta sovellusvirtualisointiin. Käytetään yleensä Linux-alustalla tai windows alijärjestelmän kautta.
+Sitä voidaan ajaa myös HyperV: tai Virtualbox:n avulla. Tämä on asennettu palvelin ryhmän `www3.systemmaintenance.intran` alle.
+
 ```
 sudo apt update
 sudo apt -y install apt-transport-https ca-certificates curl software-properties-common
@@ -25,3 +29,9 @@ exit
 
 
 ```
+## Docker komennot
+
+Docker-virtualisointi tehdään **docker-image**:N avulla. Sen voi luoda itse ohjelmointiympäristössä tai ladata valmiin sovelluksen sopivasta repositoriosta. Yleiseen käyttöön tarkoitettujen image-tiedostoja voi ladata **dockerhub:sta** Dockeria varten on tehty joukko graaffisia käyttöliittymiä, mutta yleensä lataus ja docker-kontin luominen tehdään komentoriviltä.
+
+Tärkeimmät komennot löytyvät seuraavasta kuvasta:
+![](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png)
