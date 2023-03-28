@@ -47,5 +47,5 @@ Siitä luodaan uusi kontti ja konffataan mihin porttiin komennolla `docker run -
 
 ### Käynnistys ja sammutus
 Tarkista dockerin paketin tiedot `docker ps -a`
-Käynnistä `docker start **ID-NRO**`
-Sammutus `docker stop docker **ID-NRO**`
+Käynnistä `docker start` **ID-NRO**
+Sammutus `docker stop docker` **ID-NRO**
