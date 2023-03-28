@@ -43,4 +43,9 @@ Trillium käyttää oletuksena porttia `8080`, joka on jo Tomcat-palvelimen käy
 
 ### Asennus
 Trilium Notes -palvelimen image asennetaan komennolla `sudo docker pull zadam/trilium`
-Kontin portti konfiguroidaan komennolla `docker run -p 9000:8080 zadam/trilium`
+Siitä luodaan uusi kontti ja konffataan mihin porttiin komennolla `docker run -p 9000:8080 zadam/trilium`
+
+### Käynnistys ja sammutus
+Tarkista dockerin paketin tiedot `docker ps -a`
+Käynnistä `docker start **IDNRO**`
+Sammutus `docker stop docker **IDNRO**`
