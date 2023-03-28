@@ -52,7 +52,7 @@ http {
 	gzip on;
 	include /etc/nginx/conf.d/*.conf;
 	
-	# Backend server definitions
+	# Backend server definitions to www1 and www2
 	upstream backendserver {
 		server 192.168.192.65:8080;
 		server 192.168.192.70:8080;
@@ -63,13 +63,17 @@ http {
 		listen 80;
 		root /var/www/sysmaintenance;
 	
-		# Redirect to backend servers from /geo
+		# Redirect to backend servers to get 3D map of raseko
 		location /map {
 			proxy_pass http://backendserver/geo;
 		}
+                #Redirect to Tomcat´s Geoservlet on www3
                 location /geo {
 			proxy_pass http://192.168.192.75:8080/geoserver;
 	}
+                location /notes; {
+                proxy_pass http://192.168.192.70:9000;
+       }
 }
 ```
 ## Taustapalvelimet
