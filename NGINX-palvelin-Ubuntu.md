@@ -70,7 +70,7 @@ http {
                 #Redirect to Tomcat´s Geoservlet on www3
                 location /geo {
 			proxy_pass http://192.168.192.75:8080/geoserver;
-	}
+	        }
                 location /notes; {
                 proxy_pass http://192.168.192.70:9000;
        }
