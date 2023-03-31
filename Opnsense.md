@@ -29,3 +29,6 @@ Opnsensen asetuksien muutoksen jälkeen avataan käyttis joka määritetty samaa
 ![](https://github.com/NikoKoskinen/jarjestelmatuki/blob/main/opn%20fw.png)
 ### virtual ip:
 ![](https://github.com/NikoKoskinen/jarjestelmatuki/blob/main/virtual%20ip.png)
+### DHCP määritykset
+![](https://github.com/NikoKoskinen/jarjestelmatuki/blob/main/dhcp%20servis%20lan.png)
+![](https://github.com/NikoKoskinen/jarjestelmatuki/blob/main/dhcp%20servis%20wan.png)
