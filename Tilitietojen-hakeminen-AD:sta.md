@@ -74,3 +74,6 @@ $Results | Export-Csv -Path $OutPutFile -Delimiter ";" -Encoding Unicode
 # Ilmoitetaan, kun kaikki on valmista
 Write-Warning -Message "Käyttäjät tallennettu tidostoon $OutputFile"
 ```
+
+Komento `Get-ADuser -Filter *` hakee käyttäjän perustiedot: nimet ja käyttärunnukset sekä tlin aktiivisuustiedon- Jos tarvitaan muota tietoja lisätään `-Properties`-parametri. Sille voi antaa luoettelon halutuista ominaisuuksista tyyliin `-Properties 'ominaisuus1', 'ominaisuus2'` Jos halutaan laikki AD:n tukemat ominaisuudet parametriksi annetaan `-Properties *`. Putkittamalla tulokset `Get-Member`-komennolle saa selville ominaisuuksien nimet.
+Ne eivät aina ole saman nimisiä, kuin graafisessa käyttöliittymässä. 
