@@ -1,0 +1,40 @@
+# Powershell tilitietojen lukemisessa
+AD:n sisältämiä käyttäjätunnuksia voidaan tuoda esimerkiksi tietokantapalvelimen työntekijätiedoiksi. Tuonnin voi tehdä AD:n graafisesta käyttöliittymästä tai Powershell-skriptien avulla. Tyypillinen käyttäjätieto Powershell-ikkunassa näyttää seuraavalta:
+```
+DistinguishedName : CN=Assi Kalma,CN=Users,DC=sysmaintenance,DC=intra
+Enabled           : True
+GivenName         : Assi
+Name              : Assi Kalma
+ObjectClass       : user
+ObjectGUID        : eb8cd1a2-1c0e-4215-9fac-caa6b3d75b46
+SamAccountName    : assi.kalma
+SID               : S-1-5-21-337778151-2977362420-373259442-2602
+Surname           : Kalma
+UserPrincipalName : assi.kalma@sysmaintenance.intra
+```
+Käyttäjäobjektin sisältämien tietoja tietotyypit saa selville putkittamalla `Get-ADUser -Filter *` komennon `Get-Member`-komennolle. Lyhennettynä komento näyttää seuraavalta `Get-ADUser -Filter * | GM`, jossa `GM` on `Get-Member`-komennon alias.
+
+Seuraavassa esimerkissä suodatetaan tilitietoja. Suodatukset eivät aina toimi aivan suoraviivaisesti, joten esimerkit kannattaa tallentaa myöhempää käyttöä varten.
+```
+# Suodatetaan ei-aktiiviset tilit Filter-parametrin avulla
+Get-ADUser -Filter "Enabled -eq 'false'"
+
+# Suodatetaan ainoastaan käytössä olevat tilit putkittamalla Where-Object Sovelmalle 
+# $_ on putkitukseen menevän tuloksen alias, jonka Enabled-ominaisuuden pitää olla Tosi
+Get-ADUser -Filter * | Where-Object {$_.Enabled -eq $true}
+
+
+# Haetaan palvelutilit (Managed Service Account -kansion tunnukset) AD:sta
+# Filter-parametriksi ei voi antaa osaa DistinguishedName merkkijonosta, käytetään SearchBase parametria sen sijaan
+Get-ADUser -Filter * -SearchBase "CN=Managed Service Accounts,DC=sysmaintenance,DC=intra"
+
+# Haetaan User-hakemistossa olevat käyttäjätunnukset
+Get-ADUser -Filter * -SearchBase "CN=Users,DC=sysmaintenance,DC=intra"
+
+# Haetaan User-hakemiston käytössä olevat käyttäjätunnukset
+Get-ADUser -Filter "Enabled -eq 'true'" -SearchBase "CN=Users,DC=sysmaintenance,DC=intra"
+```
+
+Huomaa, että `-Filter`-parametria käytettäessä suodatin on merkkijono, jossa on ominaisuuden nimi `Enabled`, vertailuoperaattori `-eq` ja arvo, joka on merkkijono `'true'`. Tästä syystä tarvitaan kahdet erilaiset lainausmerkit: `Get-ADUser -Filter "Enabled -eq 'false'`. `Where-Object`-komennossa käytetään taas vakiota $true(tosi). Powershell-syntaksi ja komentojen toiminta ei ole koskaan ollut erityisen johdonmukaista, joten dokumentaation lukeminen ja esimerkkien huolellinen kopiointi on tarpeen. Listan käytössä olevista vertailuoperaattoreista löydät [täältä](https://github.com/MikaVainio/Powershell/wiki/2.-Skriptien-kirjoittaminen#matemaattiset-vertailuoperaattorit).
+
+## Omien objektien luonti
